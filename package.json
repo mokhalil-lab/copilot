@@ -1,0 +1,19 @@
+{
+  "name": "copilot",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "openai": "^7.71.0",
+    "zod": "^4.6.7"
+  }
+}
